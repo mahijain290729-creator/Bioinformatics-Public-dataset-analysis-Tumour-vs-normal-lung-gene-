@@ -1,0 +1,7 @@
+Patient pairs: 60
+Probes tested: 41006
+Raw p < 0.05: 26404
+q < 0.05: 24841
+Significant and at least 2-fold: 1934
+  higher in tumour: 574
+  lower in tumour: 1360
